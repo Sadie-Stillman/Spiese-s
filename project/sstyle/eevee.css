@@ -2,7 +2,15 @@ img{
     width:200px;
     height: auto;
 }
-
+h2{
+    background-color: #a6718f;
+    width: auto;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px;
+    margin: auto;
+    height: auto;
+}
 body{
     font-family: Arial, sans-serif;
     margin: 0;
@@ -16,8 +24,8 @@ section{
     width: 50%;
     margin-left: auto;
     margin-right: auto;
-    background-color: #ae7549;
-    color: #333;
+    background-color: #80586f;
+    color: #000000;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
@@ -29,7 +37,7 @@ nav{
 nav a:hover {
     margin: 0 10px;
     text-decoration: none;
-    color: #333;
+    color: #000000;
 }
 nav a:hover {
     text-decoration: underline;
