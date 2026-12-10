@@ -1,19 +1,53 @@
 img{
     width:200px;
     height: auto;
+    border-radius: 25px;
 }
+
 header{
-    background-color: #ab7695;
+    background-color: #50311c;
     padding: 20px;
     text-align: center;
     font-family: Brush Script MT, cursive;
+    border-color: #855433;
+    border-width: 4px;
+    border-style: solid;
+    h1{
+        font-size: 36px;
+        margin-bottom: 10px;
+        background-color: #ae7549;
+        border-radius: 5px;
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    nav{
+        background-color: #b47c9c;
+        padding: 10px;
+        text-align: center;
+        border-radius: 5px;
+        color: #000000;
+        width: 60%;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+    nav a:hover {
+    text-decoration: underline;
+    color: #000000; 
+    }
+    
 }
-body{
+body {
     font-family: Garamond, serif;
     margin: 0;
     padding: 0;
     text-align: center;
-    background-color: #50311c;
+    background-image: url("../images/background.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 section{    
     font-family: Garamond, serif;
@@ -24,25 +58,43 @@ section{
     margin-right: auto;
     background-color: #ae7549;
     color: #000000;
-    border-radius: 10px;
+    border-radius: 30px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-width: 4px;
+    border-style: solid;
+    border-color: #573b4b;
+}
+p{
+    background-color: #dc9966;
+    padding: 10px;
+    border-radius: 5px;
 }
 nav{
-    background-color: #ab7695;
     padding: 10px;
     text-align: center;
-    color: #000000;
+    border-radius: 5px;
 }
 nav a:hover {
     margin: 0 10px;
     text-decoration: none;
     color: #000000;
-}
-nav a:hover {
     text-decoration: underline;
 }
 footer{
-    background-color: #ab7695;
-    padding: 10px;
+    background-color: #b47c9c;
+    padding: 2px;
     text-align: center;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    border-color: #573b4b;
+    border-width: 4px;
+    border-style: solid;
 }
+#p2{
+    background-color: #b47c9c;
+    padding: 10px;
+    border-radius: 5px;
+}
+
