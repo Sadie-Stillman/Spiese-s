@@ -9,17 +9,19 @@ header{
     padding: 20px;
     text-align: center;
     font-family: Brush Script MT, cursive;
-    border-color: #855433;
     border-width: 4px;
     border-style: solid;
     h1{
         font-size: 36px;
         margin-bottom: 10px;
         background-color: #ae7549;
-        border-radius: 5px;
         width: 70%;
         margin-left: auto;
         margin-right: auto;
+        border-radius: 25px;
+        border-width: 4px;
+        border-style: solid;
+        border-color: #e3985f;
     }
     nav{
         background-color: #b47c9c;
@@ -30,6 +32,10 @@ header{
         width: 60%;
         margin-left: auto;
         margin-right: auto;
+        border-radius: 25px;
+        border-width: 4px;
+        border-style: solid;
+        border-color: #573b4b;
 
     }
     nav a:hover {
