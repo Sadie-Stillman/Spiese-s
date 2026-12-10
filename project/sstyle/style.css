@@ -6,15 +6,17 @@ header{
     background-color: #ab7695;
     padding: 20px;
     text-align: center;
+    font-family: Brush Script MT, cursive;
 }
 body{
-    font-family: Arial, sans-serif;
+    font-family: Garamond, serif;
     margin: 0;
     padding: 0;
     text-align: center;
     background-color: #50311c;
 }
 section{    
+    font-family: Garamond, serif;
     padding: 20px;
     margin: 20px 0;
     width: 50%;

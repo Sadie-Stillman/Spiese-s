@@ -10,13 +10,23 @@ h2{
     padding: 5px;
     margin: auto;
     height: auto;
+    font-family: Brush Script MT, cursive;
 }
-body{
-    font-family: Arial, sans-serif;
+p{
+    background-color: #a6718f;
+    padding: 10px;
+    border-radius: 5px;
+}
+body {
+    font-family: Garamond, serif;
     margin: 0;
     padding: 0;
     text-align: center;
-    background-color: #ab7695;
+    background-image: url("../images/background.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 section{    
     padding: 20px;
@@ -28,9 +38,13 @@ section{
     color: #000000;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-width: 4px;
+    border-style: double;
+    border-color: #573b4b;
+    font-size: 20px;
 }
 nav{
-    background-color: #ab7695;
+    background-color: #e8c0d7;
     padding: 10px;
     text-align: center;
 }
@@ -43,7 +57,7 @@ nav a:hover {
     text-decoration: underline;
 }
 footer{
-    background-color: #ab7695;
+    background-color: #e8c0d7;
     padding: 10px;
     text-align: center;
 }
