@@ -1,12 +1,8 @@
-img{
-    width:200px;
-    height: auto;
-}
 h2{
-    background-color: #a6718f;
+    background-color: #cb92b3;
     width: auto;
     text-align: center;
-    border-radius: 5px;
+    border-radius: 30px;
     padding: 5px;
     margin: auto;
     height: auto;
@@ -15,7 +11,7 @@ h2{
 p{
     background-color: #a6718f;
     padding: 10px;
-    border-radius: 5px;
+    border-radius: 30px;
 }
 body {
     font-family: Garamond, serif;
@@ -39,7 +35,7 @@ section{
     border-radius: 30px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     border-width: 4px;
-    border-style: double;
+    border-style: solid;
     border-color: #573b4b;
     font-size: 20px;
 }
@@ -71,4 +67,7 @@ img{
     width:200px;
     height: auto;
     border-radius: 25px;
+    border-color: #cb92b3;
+    border-width: 4px;
+    border-style: solid;
 }

@@ -2,6 +2,9 @@ img{
     width:200px;
     height: auto;
     border-radius: 25px;
+    border-color: white;
+    border-width: 4px;
+    border-style: solid;
 }
 
 header{
@@ -35,7 +38,7 @@ header{
         border-radius: 25px;
         border-width: 4px;
         border-style: solid;
-        border-color: #573b4b;
+        border-color: #b47c9c;
 
     }
     nav a:hover {
@@ -66,19 +69,23 @@ section{
     color: #000000;
     border-radius: 30px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    border-width: 4px;
+    border-width: 20px;
     border-style: solid;
-    border-color: #573b4b;
+    border-color: #50311c;
 }
 p{
     background-color: #dc9966;
     padding: 10px;
-    border-radius: 5px;
+    border-radius: 30px;
 }
 nav{
     padding: 10px;
     text-align: center;
-    border-radius: 5px;
+    border-radius: 30px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: #d896bb;
+    background-color: #d896bb;
 }
 nav a:hover {
     margin: 0 10px;
@@ -93,14 +100,18 @@ footer{
     width: 50%;
     margin-left: auto;
     margin-right: auto;
-    border-radius: 5px;
-    border-color: #573b4b;
+    border-radius: 30px;
+    border-color: #b47c9c;
     border-width: 4px;
     border-style: solid;
 }
 #p2{
     background-color: #b47c9c;
-    padding: 10px;
+    padding: 30px;
     border-radius: 5px;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #b47c9c;
+
 }
 
